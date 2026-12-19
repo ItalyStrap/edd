@@ -1,11 +1,11 @@
 # ItalyStrap for EDD Updater API
 
-[![Build Status](https://travis-ci.org/ItalyStrap/edd.svg?branch=master)](https://travis-ci.org/ItalyStrap/edd)
 [![Latest Stable Version](https://img.shields.io/packagist/v/italystrap/edd.svg)](https://packagist.org/packages/italystrap/edd)
 [![Total Downloads](https://img.shields.io/packagist/dt/italystrap/edd.svg)](https://packagist.org/packages/italystrap/edd)
 [![Latest Unstable Version](https://img.shields.io/packagist/vpre/italystrap/edd.svg)](https://packagist.org/packages/italystrap/edd)
-[![License](https://img.shields.io/packagist/l/italystrap/edd.svg)](https://packagist.org/packages/italystrap/edd)
 ![PHP from Packagist](https://img.shields.io/packagist/php-v/italystrap/edd)
+[![License](https://img.shields.io/packagist/l/italystrap/edd.svg)](https://packagist.org/packages/italystrap/edd)
+[![Build Status](https://travis-ci.org/ItalyStrap/edd.svg?branch=master)](https://travis-ci.org/ItalyStrap/edd)
 
 PHP Sanitizer and Validation OOP way
 
@@ -16,6 +16,7 @@ PHP Sanitizer and Validation OOP way
 * [Advanced Usage](#advanced-usage)
 * [Contributing](#contributing)
 * [License](#license)
+* [Credits](#credits)
 
 ## Installation
 

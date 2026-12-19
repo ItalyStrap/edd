@@ -1,9 +1,13 @@
-/wp-content/
+# Composer
 /vendor/
+/composer.lock
 
+# Bone
+bone.*
+
+# Project
+/wp-content/
 /_others/
-
 *.local
 codeception.yml
-*.lock
 .php_cs.cache

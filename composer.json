@@ -1,20 +1,25 @@
 {
     "name": "italystrap/edd",
     "description": "Updater plugin for the ItalyStrap Framework",
-    "keywords": ["wordpress","edd","update"],
+    "keywords": [
+        "wordpress",
+        "edd",
+        "update"
+    ],
     "type": "library",
     "license": "MIT",
     "authors": [
         {
-            "name": "overclokk",
+            "name": "Enea Overclokk",
             "email": "info@overclokk.net",
             "homepage": "https://www.italystrap.com",
             "role": "Developer"
         }
     ],
-    "minimum-stability": "stable",
+    "minimum-stability": "dev",
+    "prefer-stable": true,
     "require": {
-        "php" : ">=7.2"
+        "php": ">=7.2"
     },
     "require-dev": {
         "lucatume/wp-browser": "~2.2",
@@ -43,8 +48,8 @@
             "test"
         ]
     },
-    "support"    : {
-        "issues": "https://github.com/ItalyStrap/settings/issues",
-        "source": "https://github.com/ItalyStrap/settings"
+    "support": {
+        "issues": "https://github.com/ItalyStrap/edd/issues",
+        "source": "https://github.com/ItalyStrap/edd"
     }
 }
